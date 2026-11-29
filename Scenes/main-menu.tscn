@@ -60,11 +60,6 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_j5ll4")
 
-[node name="Panel" type="Panel" parent="." unique_id=276648278]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=450318790]
 position = Vector2(508, 388)
 scale = Vector2(0.38860193, 0.32136187)
