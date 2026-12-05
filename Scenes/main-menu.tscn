@@ -56,6 +56,8 @@ layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_top = 15.0
+offset_bottom = 15.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_j5ll4")
@@ -84,10 +86,10 @@ layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
 anchor_bottom = 1.0
-offset_left = 1.0
-offset_top = -111.0
-offset_right = 252.0
-offset_bottom = 92.0
+offset_left = 8.0
+offset_top = -137.0
+offset_right = 259.0
+offset_bottom = 66.0
 grow_vertical = 0
 
 [node name="Start" type="Button" parent="VBoxContainer" unique_id=691303760]
@@ -121,10 +123,10 @@ text = "Exit
 
 [node name="Label" type="Label" parent="." unique_id=1666224292]
 layout_mode = 0
-offset_left = 202.0
-offset_top = 72.0
-offset_right = 913.0
-offset_bottom = 169.0
+offset_left = 240.0
+offset_top = 7.0
+offset_right = 951.0
+offset_bottom = 104.0
 theme_override_fonts/font = ExtResource("3_c3dvt")
 theme_override_font_sizes/font_size = 100
 text = "Mutant Core"

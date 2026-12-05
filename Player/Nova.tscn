@@ -10,7 +10,7 @@
 size = Vector2(18, 48)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qgcw3"]
-size = Vector2(16, 46)
+size = Vector2(14, 44)
 
 [node name="Nova" type="CharacterBody2D" unique_id=716686406]
 script = ExtResource("1_qgcw3")
