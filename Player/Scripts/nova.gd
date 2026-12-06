@@ -4,6 +4,15 @@ class_name Nova extends CharacterBody2D
 @export var move_speed: float = 150
 #endregion
 
+#region /// on ready variables
+@onready var sprite_2d: Sprite2D = $Sprite2D
+@onready var collision_stand: CollisionShape2D = $CollisionStand
+@onready var collision_crouch: CollisionShape2D = $CollisionCrouch
+@onready var onewayplatform_ray_cast: RayCast2D = $"onewayplatform RayCast"
+
+#endregion
+
+
 #region /// state machine variables
 var states : Array[PlayerState]
 var current_state: PlayerState : 

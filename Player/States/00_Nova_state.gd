@@ -9,7 +9,7 @@ var next_state : PlayerState
 @onready var run: PlayerStateRun = %Run
 @onready var jump: PlayerStatejump = %Jump
 @onready var fall: PlayerStateFall = %Fall
-
+@onready var crouch: PlayerStateCrouch = %Crouch
 #endregion
 
 

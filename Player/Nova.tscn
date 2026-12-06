@@ -5,14 +5,20 @@
 [ext_resource type="Script" uid="uid://ddvxrdjc53g3x" path="res://Player/States/Run.gd" id="3_ujuv3"]
 [ext_resource type="Script" uid="uid://7g53hd57m0cr" path="res://Player/States/Jump.gd" id="4_greet"]
 [ext_resource type="Script" uid="uid://24gc2vhuayqj" path="res://Player/States/Fall.gd" id="5_greet"]
+[ext_resource type="Script" uid="uid://ciiif010cagyf" path="res://Player/States/Crouch.gd" id="6_8mkd7"]
 
 [sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_mj071"]
 size = Vector2(18, 48)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qgcw3"]
-size = Vector2(14, 44)
+size = Vector2(14, 45)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8mkd7"]
+size = Vector2(14, 25.5)
 
 [node name="Nova" type="CharacterBody2D" unique_id=716686406]
+collision_layer = 0
+collision_mask = 3
 script = ExtResource("1_qgcw3")
 
 [node name="States" type="Node" parent="." unique_id=1906734061]
@@ -33,13 +39,23 @@ script = ExtResource("4_greet")
 unique_name_in_owner = true
 script = ExtResource("5_greet")
 
+[node name="Crouch" type="Node" parent="States" unique_id=2098886186]
+unique_name_in_owner = true
+script = ExtResource("6_8mkd7")
+
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1056670362]
-position = Vector2(0, -24)
+position = Vector2(-8.940697e-08, -23)
+scale = Vector2(0.7777778, 0.9583333)
 texture = SubResource("PlaceholderTexture2D_mj071")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1285126068]
-position = Vector2(0, -24)
+[node name="CollisionStand" type="CollisionShape2D" parent="." unique_id=1285126068]
+position = Vector2(0, -23.5)
 shape = SubResource("RectangleShape2D_qgcw3")
+
+[node name="CollisionCrouch" type="CollisionShape2D" parent="." unique_id=171698743]
+position = Vector2(0, -13.75)
+shape = SubResource("RectangleShape2D_8mkd7")
+disabled = true
 
 [node name="Label" type="Label" parent="." unique_id=300475449]
 offset_left = -21.0
@@ -48,3 +64,8 @@ offset_right = 22.0
 offset_bottom = -46.0
 text = "Idle"
 horizontal_alignment = 1
+
+[node name="onewayplatform RayCast" type="RayCast2D" parent="." unique_id=1124362804]
+target_position = Vector2(0, 4)
+collision_mask = 2
+hit_from_inside = true
