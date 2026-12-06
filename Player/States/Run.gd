@@ -23,6 +23,8 @@ func exit () -> void:
 
 func handled_input (_event : InputEvent) -> PlayerState:
 	#handle input
+	if _event.is_action_pressed("Jump"):
+		return jump
 	return next_state
 
 
@@ -34,5 +36,7 @@ func process(_delta: float) -> PlayerState:
 
 
 func physics_process(_delta: float) -> PlayerState:
+	if player.is_on_floor()== false:
+		return fall
 	player.velocity.x= player.direction.x * player.move_speed
 	return next_state
